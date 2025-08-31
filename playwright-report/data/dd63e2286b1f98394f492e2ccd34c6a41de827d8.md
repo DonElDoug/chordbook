@@ -1,0 +1,259 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: Title
+          - textbox "Song Title" [ref=e12]: My Song
+        - generic [ref=e14]:
+          - generic [ref=e15]: Artist
+          - textbox "Artist Name" [ref=e16]
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - button "💾 Export" [ref=e19]
+          - generic [ref=e21] [cursor=pointer]: 📁 Import
+        - generic [ref=e22]:
+          - generic [ref=e23]: Key
+          - generic [ref=e24]:
+            - combobox "Key selection" [ref=e25] [cursor=pointer]:
+              - option "C major" [selected]
+              - option "Db major"
+              - option "D major"
+              - option "Eb major"
+              - option "E major"
+              - option "F major"
+              - option "Gb major"
+              - option "G major"
+              - option "Ab major"
+              - option "A major"
+              - option "Bb major"
+              - option "B major"
+              - option "A minor"
+              - option "Bb minor"
+              - option "B minor"
+              - option "C minor"
+              - option "C# minor"
+              - option "D minor"
+              - option "Eb minor"
+              - option "E minor"
+              - option "F minor"
+              - option "F# minor"
+              - option "G minor"
+              - option "G# minor"
+            - generic:
+              - img
+        - generic [ref=e26]:
+          - button "Transpose down" [ref=e27]: −
+          - button "Transpose up" [ref=e28]: +
+        - button "🎼 Roman → Chords" [ref=e29]:
+          - generic [ref=e30]: 🎼 Roman → Chords
+  - main [ref=e32]:
+    - heading "Chord Notebook" [level=1] [ref=e33]
+    - generic [ref=e34]:
+      - generic [ref=e36]:
+        - generic [ref=e39]:
+          - button "Intro" [ref=e41]:
+            - generic [ref=e42]: Intro
+            - img [ref=e43]
+          - generic [ref=e46]:
+            - button "Remove bar" [ref=e47]: −
+            - generic [ref=e48]: 8 bars
+            - button "Add bar" [ref=e49]: +
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - generic [ref=e53]:
+                - button "Chord I" [ref=e58]:
+                  - generic [ref=e60] [cursor=pointer]: I
+                - button "Add chord" [ref=e61]
+                - button "Add chord" [ref=e62]
+                - button "Add chord" [ref=e63]
+              - generic: "1"
+            - generic [ref=e64]:
+              - generic [ref=e65]:
+                - button "Chord vi" [ref=e70]:
+                  - generic [ref=e72] [cursor=pointer]: vi
+                - button "Add chord" [ref=e73]
+                - button "Add chord" [ref=e74]
+                - button "Add chord" [ref=e75]
+              - generic: "2"
+            - generic [ref=e76]:
+              - generic [ref=e77]:
+                - button "Chord IV" [ref=e82]:
+                  - generic [ref=e84] [cursor=pointer]: IV
+                - button "Add chord" [ref=e85]
+                - button "Chord V" [ref=e86]:
+                  - generic [ref=e88] [cursor=pointer]: V
+                  - button "×" [ref=e89]
+                - button "Add chord" [ref=e90]
+              - generic: "3"
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - button "Chord I" [ref=e98]:
+                  - generic [ref=e100] [cursor=pointer]: I
+                - button "Add chord" [ref=e101]
+                - button "Add chord" [ref=e102]
+                - button "Add chord" [ref=e103]
+              - generic: "4"
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - generic [ref=e106]:
+                - button "Chord ii" [ref=e111]:
+                  - generic [ref=e113] [cursor=pointer]: ii
+                - button "Add chord" [ref=e114]
+                - button "Add chord" [ref=e115]
+                - button "Add chord" [ref=e116]
+              - generic: "5"
+            - generic [ref=e117]:
+              - generic [ref=e118]:
+                - button "Chord V^7" [ref=e123]:
+                  - generic [ref=e125] [cursor=pointer]:
+                    - text: V
+                    - superscript [ref=e126] [cursor=pointer]: "7"
+                - button "Add chord" [ref=e127]
+                - button "Add chord" [ref=e128]
+                - button "Add chord" [ref=e129]
+              - generic: "6"
+            - generic [ref=e130]:
+              - generic [ref=e131]:
+                - button "Chord I" [ref=e136]:
+                  - generic [ref=e138] [cursor=pointer]: I
+                - button "Add chord" [ref=e139]
+                - button "Add chord" [ref=e140]
+                - button "Add chord" [ref=e141]
+              - generic: "7"
+            - generic [ref=e142]:
+              - generic [ref=e143]:
+                - button "Chord vi" [ref=e149]:
+                  - generic [ref=e151] [cursor=pointer]: vi
+                - button "Add chord" [ref=e152]
+                - button "Add chord" [ref=e153]
+                - button "Add chord" [ref=e154]
+              - generic: "8"
+              - button "Add bar" [ref=e156]:
+                - img [ref=e157]
+      - generic [ref=e160]:
+        - generic [ref=e163]:
+          - button "×" [ref=e165]
+          - button "Verse" [ref=e167]:
+            - generic [ref=e168]: Verse
+            - img [ref=e169]
+          - generic [ref=e172]:
+            - button "Remove bar" [ref=e173]: −
+            - generic [ref=e174]: 8 bars
+            - button "Add bar" [ref=e175]: +
+        - generic [ref=e176]:
+          - generic [ref=e177]:
+            - generic [ref=e178]:
+              - generic [ref=e179]:
+                - button "Add chord" [ref=e184]
+                - button "Add chord" [ref=e185]
+                - button "Add chord" [ref=e186]
+                - button "Add chord" [ref=e187]
+              - generic: "1"
+            - generic [ref=e188]:
+              - generic [ref=e189]:
+                - button "Add chord" [ref=e194]
+                - button "Add chord" [ref=e195]
+                - button "Add chord" [ref=e196]
+                - button "Add chord" [ref=e197]
+              - generic: "2"
+            - generic [ref=e198]:
+              - generic [ref=e199]:
+                - button "Add chord" [ref=e204]
+                - button "Add chord" [ref=e205]
+                - button "Add chord" [ref=e206]
+                - button "Add chord" [ref=e207]
+              - generic: "3"
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - button "Add chord" [ref=e215]
+                - button "Add chord" [ref=e216]
+                - button "Add chord" [ref=e217]
+                - button "Add chord" [ref=e218]
+              - generic: "4"
+          - generic [ref=e219]:
+            - generic [ref=e220]:
+              - generic [ref=e221]:
+                - button "Add chord" [ref=e226]
+                - button "Add chord" [ref=e227]
+                - button "Add chord" [ref=e228]
+                - button "Add chord" [ref=e229]
+              - generic: "5"
+            - generic [ref=e230]:
+              - generic [ref=e231]:
+                - button "Add chord" [ref=e236]
+                - button "Add chord" [ref=e237]
+                - button "Add chord" [ref=e238]
+                - button "Add chord" [ref=e239]
+              - generic: "6"
+            - generic [ref=e240]:
+              - generic [ref=e241]:
+                - button "Add chord" [ref=e246]
+                - button "Add chord" [ref=e247]
+                - button "Add chord" [ref=e248]
+                - button "Add chord" [ref=e249]
+              - generic: "7"
+            - generic [ref=e250]:
+              - generic [ref=e251]:
+                - button "Add chord" [ref=e257]
+                - button "Add chord" [ref=e258]
+                - button "Add chord" [ref=e259]
+                - button "Add chord" [ref=e260]
+              - generic: "8"
+              - button "Add bar" [ref=e262]:
+                - img [ref=e263]
+      - generic [ref=e266]:
+        - generic [ref=e269]:
+          - button "×" [ref=e271]
+          - button "Chorus" [ref=e273]:
+            - generic [ref=e274]: Chorus
+            - img [ref=e275]
+          - generic [ref=e278]:
+            - button "Remove bar" [ref=e279]: −
+            - generic [ref=e280]: 4 bars
+            - button "Add bar" [ref=e281]: +
+        - generic [ref=e283]:
+          - generic [ref=e284]:
+            - generic [ref=e285]:
+              - button "Add chord" [ref=e290]
+              - button "Add chord" [ref=e291]
+              - button "Add chord" [ref=e292]
+              - button "Add chord" [ref=e293]
+            - generic: "1"
+          - generic [ref=e294]:
+            - generic [ref=e295]:
+              - button "Add chord" [ref=e300]
+              - button "Add chord" [ref=e301]
+              - button "Add chord" [ref=e302]
+              - button "Add chord" [ref=e303]
+            - generic: "2"
+          - generic [ref=e304]:
+            - generic [ref=e305]:
+              - button "Add chord" [ref=e310]
+              - button "Add chord" [ref=e311]
+              - button "Add chord" [ref=e312]
+              - button "Add chord" [ref=e313]
+            - generic: "3"
+          - generic [ref=e314]:
+            - generic [ref=e315]:
+              - button "Add chord" [ref=e321]
+              - button "Add chord" [ref=e322]
+              - button "Add chord" [ref=e323]
+              - button "Add chord" [ref=e324]
+            - generic: "4"
+            - button "Add bar" [ref=e326]:
+              - img [ref=e327]
+      - button "+ Add Section" [ref=e330]
+  - contentinfo [ref=e331]:
+    - generic [ref=e333]:
+      - generic [ref=e334]:
+        - text: 💡
+        - strong [ref=e335]: "Shortcuts:"
+      - generic [ref=e336]: Ctrl+↑/↓ Transpose
+      - generic [ref=e337]: Ctrl+T Toggle Mode
+      - generic [ref=e338]: Ctrl+N New Section
+```
